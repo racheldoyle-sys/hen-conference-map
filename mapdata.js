@@ -271,71 +271,6 @@ var simplemaps_namap_mapdata={
   },
   locations: {
     "0": {
-      name: "HFCA - Hawaii Fire Chiefs Association Conference",
-      color: "#f99c1c",
-      lat: 21.001068,
-      lng: -156.654114,
-      eventType: "Conference",
-      startDate: "2026-11-16",
-      endDate: "2026-11-20",
-      state: "HI",
-      url: "https://hawaiifirechiefs.org/events/annual-conference/"
-    },
-    "1": {
-      name: "Ontario Fire Chiefs Conference",
-      color: "#3076bc",
-      lat: 43.076285,
-      lng: -79.085081,
-      eventType: "Conference",
-      startDate: "2026-11-18",
-      endDate: "2026-11-20",
-      state: "ON",
-      url: "https://www.firefightingincanada.com/events/2026-oafc-conference-and-trade-show/"
-    },
-    "2": {
-      name: "OFDDA - Oregon Fire District Directors Association",
-      color: "#f99c1c",
-      lat: 45.994092,
-      lng: -123.925376,
-      eventType: "Conference",
-      startDate: "2026-11-19",
-      endDate: "2026-11-21",
-      state: "OR",
-      url: "https://ofdda.com/"
-    },
-    "3": {
-      name: "Broad Street Breakdown - CFDIA December Educational Presentation",
-      color: "#3cb54a",
-      lat: 41.466269,
-      lng: -72.834751,
-      eventType: "Conference",
-      startDate: "2026-12-01",
-      endDate: "2026-12-01",
-      state: "CT"
-    },
-    "4": {
-      name: "For Them Conference",
-      color: "#3076bc",
-      lat: 30.098538,
-      lng: -94.093409,
-      eventType: "Conference",
-      startDate: "2026-12-03",
-      endDate: "2026-12-05",
-      state: "TX",
-      url: "https://www.facebook.com/people/For-Them-Fire-Conference/100089683542282/"
-    },
-    "5": {
-      name: "South Dakota Fire Chiefs Association Conference",
-      color: "#3076bc",
-      lat: 44.394722,
-      lng: -103.715556,
-      eventType: "Conference",
-      startDate: "2026-12-03",
-      endDate: "2026-12-05",
-      state: "SD",
-      url: "https://members.sdfirefighters.org/event-calendar/details/2026-sd-fire-chiefs-annual-leadership-conference-1577900"
-    },
-    "6": {
       name: "IAFC Technology Summit",
       color: "#3076bc",
       lat: 39.742125,
@@ -346,7 +281,18 @@ var simplemaps_namap_mapdata={
       state: "CO",
       url: "https://community.iafc.org/TSI26/login"
     },
-    "7": {
+    "1": {
+      name: "2026 CT & RI Health and Safety Conference",
+      color: "#3cb54a",
+      lat: 41.473336,
+      lng: -71.960003,
+      eventType: "Conference",
+      startDate: "2026-12-13",
+      endDate: "2026-12-15",
+      state: "CT",
+      url: "https://www.upffa.org/main_column.cfm"
+    },
+    "2": {
       name: "Mississippi Fire Chief's / Firefighters Mid Winter Conference",
       color: "#3076bc",
       lat: 34.370955,
@@ -357,7 +303,7 @@ var simplemaps_namap_mapdata={
       state: "MS",
       url: "https://registration.msfirechiefs.org/attendee-event/fire-chiefs-association-2026-mid-winter-conference/register"
     },
-    "8": {
+    "3": {
       name: "North Central Florida Fire Conference",
       color: "#3076bc",
       lat: 29.320394,
@@ -368,18 +314,29 @@ var simplemaps_namap_mapdata={
       state: "FL",
       url: "https://fireconferencencf.com/event-information/"
     },
-    "9": {
+    "4": {
       name: "Florida Fire and EMS Conference",
       color: "#3076bc",
       lat: 28.42878,
       lng: -81.462092,
       eventType: "Conference",
       startDate: "2027-01-03",
-      endDate: "2027-01-03",
+      endDate: "2027-01-06",
       state: "FL",
       url: "https://flfireems.com/"
     },
-    "10": {
+    "5": {
+      name: "Sierra Blanca Wildland Fire Academy",
+      color: "#3cb54a",
+      lat: 33.354066,
+      lng: -105.662742,
+      eventType: "Conference",
+      startDate: "2027-01-03",
+      endDate: "2027-01-07",
+      state: "NM",
+      url: "https://sbwfacademy.com"
+    },
+    "6": {
       name: "Utah Winter Fire School",
       color: "#3076bc",
       lat: 37.07722,
@@ -390,7 +347,7 @@ var simplemaps_namap_mapdata={
       state: "UT",
       url: "https://www.uvu.edu/ufra/training/winterfireschool.html"
     },
-    "11": {
+    "7": {
       name: "NCAFC Mid Winter Conference",
       color: "#3076bc",
       lat: 35.365323,
@@ -401,7 +358,18 @@ var simplemaps_namap_mapdata={
       state: "NC",
       url: "https://www.ncafc.com/"
     },
-    "12": {
+    "8": {
+      name: "Lt. Andy Fredricks, FDNY Memorial Seminar & Exhibits",
+      color: "#3cb54a",
+      lat: 41.059327,
+      lng: -73.832496,
+      eventType: "Conference",
+      startDate: "2027-01-29",
+      endDate: "2027-01-29",
+      state: "NY",
+      url: "https://www.elmsfordfd.com/seminar/"
+    },
+    "9": {
       name: "Oregon Fire Chiefs",
       color: "#3cb54a",
       lat: 43.874007,
